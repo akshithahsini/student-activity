@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<h1 class="page-title">Your Registration Details</h1>
+
+<div class="card">
+    <p><b>Name:</b> <span id="d-name"></span></p>
+    <p><b>Roll Number:</b> <span id="d-roll"></span></p>
+    <p><b>Department:</b> <span id="d-dept"></span></p>
+    <p><b>Year:</b> <span id="d-year"></span></p>
+    <p><b>Selected Activity:</b> <span id="d-activity"></span></p>
+
+    <a href="feedback.html" class="button">Continue → Give Feedback</a>
+</div>
+
+<script>
+    let s = JSON.parse(localStorage.getItem("lastStudent"));
+    if (s) {
+        document.getElementById("d-name").textContent = s.name;
+        document.getElementById("d-roll").textContent = s.roll;
+        document.getElementById("d-dept").textContent = s.dept;
+        document.getElementById("d-year").textContent = s.year;
+        document.getElementById("d-activity").textContent = s.activity;
+    }
+</script>
+
+</body>
+</html>

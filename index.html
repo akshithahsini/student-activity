@@ -1,8 +1,7 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Login | Student Activities</title>
+    <title>Login</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg">
@@ -13,10 +12,9 @@
     <input id="username" class="input" type="text" placeholder="Username">
     <input id="password" class="input" type="password" placeholder="Password">
 
-    <!-- CAPTCHA -->
     <div class="captcha-box">
         <span id="captcha-text"></span>
-        <button type="button" class="small-btn" onclick="generateCaptcha()">↻</button>
+        <button onclick="generateCaptcha()" class="small-btn">↻</button>
     </div>
 
     <input id="captcha-input" class="input" type="text" placeholder="Enter CAPTCHA">
@@ -24,11 +22,12 @@
     <button id="loginBtn" class="button">Login</button>
 
     <p class="hint">
-        Admin: <b>admin / admin123</b><br>
-        Student: <b>student / 1234</b>
+        Admin → <b>admin/admin123</b><br>
+        Student → <b>student/1234</b>
     </p>
 </div>
 
 <script src="app.js"></script>
+
 </body>
 </html>

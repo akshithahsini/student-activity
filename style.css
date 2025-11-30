@@ -1,109 +1,73 @@
-/* Background */
-.bg {
-    background: linear-gradient(135deg, #4f46e5, #2563eb);
-    min-height: 100vh;
-    padding: 40px 15px;
-    font-family: "Segoe UI", Arial, sans-serif;
-}
-
-/* Main Cards */
-.card, .login-card {
-    width: 380px;
-    background: white;
-    padding: 25px;
-    margin: auto;
-    margin-top: 40px;
-    border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+body.bg {
+    background: linear-gradient(135deg,#4f46e5,#2563eb);
+    padding: 40px;
+    font-family: Arial;
 }
 
 .card {
-    width: 100%;
-    max-width: 500px;
+    background:white;
+    padding:20px;
+    margin:auto;
+    max-width:420px;
+    border-radius:12px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.2);
 }
 
-/* Titles */
-.card-title, .page-title {
-    text-align: center;
-    margin-bottom: 20px;
-    color: #111827;
-    font-weight: bold;
+.page-title, .card-title {
+    text-align:center;
+    font-size:22px;
+    margin-bottom:15px;
 }
 
-/* Inputs */
 .input {
-    width: 100%;
-    padding: 12px;
-    margin: 7px 0;
-    border-radius: 8px;
-    border: 1px solid #ccc;
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
 }
 
-.input:focus {
-    outline: none;
-    border-color: #2563eb;
-}
-
-/* Buttons */
 .button {
-    width: 100%;
-    padding: 12px;
-    background: #2563eb;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
+    width:100%;
+    padding:12px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-top:10px;
+    cursor:pointer;
 }
 
-/* Navigation */
-.top-nav {
-    text-align: center;
-    margin-bottom: 20px;
-}
-
-.nav-link {
-    background: black;
-    color: white;
-    padding: 7px 15px;
-    border-radius: 20px;
-    text-decoration: none;
-}
-
-/* Table */
 .table {
-    width: 100%;
-    border-collapse: collapse;
+    width:100%;
+    border-collapse:collapse;
 }
 
 .table th {
-    background: #2563eb;
-    color: white;
-    padding: 10px;
+    background:#2563eb;
+    color:white;
+    padding:8px;
 }
 
 .table td {
-    padding: 10px;
-    border: 1px solid #ddd;
+    border:1px solid #ccc;
+    padding:8px;
 }
 
-/* CAPTCHA */
 .captcha-box {
-    display: flex;
-    justify-content: space-between;
-    background: #eef0f4;
-    padding: 10px;
-    margin: 7px 0;
-    border-radius: 8px;
-    font-size: 20px;
-    font-weight: bold;
-    letter-spacing: 5px;
+    background:#eee;
+    padding:10px;
+    margin:8px 0;
+    display:flex;
+    justify-content:space-between;
+    border-radius:8px;
+    font-weight:bold;
 }
 
 .small-btn {
-    background: #2563eb;
-    color: white;
-    border: none;
-    padding: 5px 10px;
-    border-radius: 6px;
-    cursor: pointer;
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:5px 12px;
+    border-radius:8px;
 }

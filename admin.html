@@ -1,64 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Admin Dashboard | Student Activities</title>
+    <title>Admin Portal</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg">
 
 <h1 class="page-title">Admin Dashboard</h1>
 
-<div class="top-nav">
-    <a href="index.html" class="nav-link">Logout</a>
-</div>
+<div class="card">
 
-<div class="grid">
-    <!-- Activity Management -->
-    <div class="card">
-        <h2 class="card-title">Manage Activities</h2>
+<h2 class="card-title">Student Registrations</h2>
+<table class="table">
+<thead>
+<tr>
+<th>Name</th><th>Roll</th><th>Dept</th><th>Year</th><th>Activity</th>
+</tr>
+</thead>
+<tbody id="registration-body"></tbody>
+</table>
 
-        <form id="activity-form">
-            <input id="act-name" class="input" type="text" placeholder="Activity Name">
-            <input id="act-type" class="input" type="text" placeholder="Type (Club / Sports / Cultural)">
-            <input id="act-date" class="input" type="date">
-            <input id="act-coordinator" class="input" type="text" placeholder="Coordinator Name">
-            <input id="act-status" class="input" type="text" placeholder="Status (Planned / Ongoing / Completed)">
+<h2 class="card-title">Feedbacks</h2>
+<table class="table">
+<thead>
+<tr>
+<th>Name</th><th>Roll</th><th>Rating</th><th>Feedback</th>
+</tr>
+</thead>
+<tbody id="feedback-body"></tbody>
+</table>
 
-            <button type="submit" class="button">Save Activity</button>
-        </form>
-
-        <table class="table">
-            <thead>
-                <tr>
-                    <th>Activity</th>
-                    <th>Type</th>
-                    <th>Date</th>
-                    <th>Coordinator</th>
-                    <th>Status</th>
-                    <th>Actions</th>
-                </tr>
-            </thead>
-            <tbody id="admin-activity-body"></tbody>
-        </table>
-    </div>
-
-    <!-- Registrations -->
-    <div class="card">
-        <h2 class="card-title">Student Registrations</h2>
-        <table class="table">
-            <thead>
-                <tr>
-                    <th>Student</th>
-                    <th>Roll</th>
-                    <th>Dept</th>
-                    <th>Year</th>
-                    <th>Activity</th>
-                </tr>
-            </thead>
-            <tbody id="registration-body"></tbody>
-        </table>
-    </div>
 </div>
 
 <script src="app.js"></script>

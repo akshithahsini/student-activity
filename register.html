@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<h1 class="page-title">Register for Activity</h1>
+
+<div class="card">
+
+<input id="stu-name" class="input" type="text" placeholder="Name">
+<input id="stu-roll" class="input" type="text" placeholder="Roll Number">
+<input id="stu-dept" class="input" type="text" placeholder="Department">
+<input id="stu-year" class="input" type="text" placeholder="Year">
+
+<select id="activity-select" class="input">
+    <option value="">-- Select Activity --</option>
+    <option value="Football">Football</option>
+    <option value="Cricket">Cricket</option>
+    <option value="Basketball">Basketball</option>
+    <option value="Badminton">Badminton</option>
+    <option value="Robotics Workshop">Robotics Workshop</option>
+    <option value="Dance Club">Dance Club</option>
+</select>
+
+<button onclick="submitRegistration()" class="button">Submit Registration</button>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>

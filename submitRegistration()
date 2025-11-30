@@ -1,31 +1,35 @@
 function submitRegistration() {
-    const name = document.getElementById("stu-name").value.trim();
-    const roll = document.getElementById("stu-roll").value.trim();
-    const dept = document.getElementById("stu-dept").value.trim();
-    const year = document.getElementById("stu-year").value.trim();
-    const activity = activitySelect.value;
+    // Get form values
+    let name = document.getElementById("stu-name").value.trim();
+    let roll = document.getElementById("stu-roll").value.trim();
+    let dept = document.getElementById("stu-dept").value.trim();
+    let year = document.getElementById("stu-year").value.trim();
+    let activity = document.getElementById("activity-select").value;
 
+    // Validation
     if (!name || !roll || !dept || !year || !activity) {
-        alert("Fill all details!");
+        alert("Please fill all fields!");
         return;
     }
 
-    const newReg = { name, roll, dept, year, activity };
+    // Create registration entry
+    let newReg = {
+        name: name,
+        roll: roll,
+        dept: dept,
+        year: year,
+        activity: activity
+    };
 
+    // Load existing registrations OR empty list
+    let registrations = JSON.parse(localStorage.getItem("registrations") || "[]");
+
+    // Add new registration
     registrations.push(newReg);
-    saveRegistrations();
 
-    alert("Registration successful!");
+    // Save back to localStorage
+    localStorage.setItem("registrations", JSON.stringify(registrations));
 
-    // Clear input fields
-    document.getElementById("stu-name").value = "";
-    document.getElementById("stu-roll").value = "";
-    document.getElementById("stu-dept").value = "";
-    document.getElementById("stu-year").value = "";
-    activitySelect.value = "";
-
-    // IMPORTANT: Update admin page table if open
-    if (document.getElementById("registration-body")) {
-        renderRegistrations();
-    }
+    // Redirect to submission confirmation page
+    window.location.href = "submit.html";
 }

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<h1 class="page-title">Submit Feedback</h1>
+
+<div class="card">
+
+<input id="fb-name" class="input" type="text" placeholder="Your Name">
+<input id="fb-roll" class="input" type="text" placeholder="Roll Number">
+
+<select id="fb-rating" class="input">
+    <option value="">-- Rating --</option>
+    <option value="⭐">⭐</option>
+    <option value="⭐⭐">⭐⭐</option>
+    <option value="⭐⭐⭐">⭐⭐⭐</option>
+    <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+    <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+</select>
+
+<textarea id="fb-message" class="input" rows="3" placeholder="Write your feedback..."></textarea>
+
+<button onclick="submitFeedback()" class="button">Submit Feedback</button>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

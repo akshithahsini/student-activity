@@ -1,24 +1,28 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>Login | Student Activities</title>
+    <title>Activities</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg">
 
-<div class="card login-card">
-    <h2 class="card-title">Student Activities Login</h2>
+<h1 class="page-title">Available Activities</h1>
 
-    <input id="username" class="input" type="text" placeholder="Username">
-    <input id="password" class="input" type="password" placeholder="Password">
+<div class="card">
+<table class="table">
+    <thead>
+        <tr>
+            <th>Activity</th>
+            <th>Type</th>
+            <th>Date</th>
+            <th>Coordinator</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="student-activity-body"></tbody>
+</table>
 
-    <button id="loginBtn" class="button">Login</button>
-
-    <p class="hint">
-        Admin: <b>admin / admin123</b> <br>
-        Student: <b>student / 1234</b>
-    </p>
+<a href="register.html" class="button">Register →</a>
 </div>
 
 <script src="app.js"></script>
