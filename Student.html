@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard | Student Activities</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg">
+
+<h1 class="page-title">Student Dashboard</h1>
+
+<div class="top-nav">
+    <a href="index.html" class="nav-link">Logout</a>
+</div>
+
+<div class="grid">
+    <!-- Activities list -->
+    <div class="card">
+        <h2 class="card-title">Available Activities</h2>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>Activity</th>
+                    <th>Type</th>
+                    <th>Date</th>
+                    <th>Coordinator</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="student-activity-body"></tbody>
+        </table>
+    </div>
+
+    <!-- Registration form -->
+    <div class="card">
+        <h2 class="card-title">Register for an Activity</h2>
+
+        <input id="stu-name" class="input" type="text" placeholder="Student Name">
+        <input id="stu-roll" class="input" type="text" placeholder="Roll Number">
+        <input id="stu-dept" class="input" type="text" placeholder="Department">
+        <input id="stu-year" class="input" type="text" placeholder="Year (e.g., 1st, 2nd, 3rd)">
+
+        <select id="activity-select" class="input">
+            <option value="">-- Select Activity --</option>
+        </select>
+
+        <button class="button" onclick="submitRegistration()">Submit Registration</button>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

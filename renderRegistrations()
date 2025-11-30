@@ -1,0 +1,23 @@
+function renderRegistrations() {
+    if (!document.getElementById("registration-body")) return;
+
+    let registrationBody = document.getElementById("registration-body");
+    registrationBody.innerHTML = "";
+
+    if (registrations.length === 0) {
+        registrationBody.innerHTML = `<tr><td colspan="5">No registrations yet</td></tr>`;
+        return;
+    }
+
+    registrations.forEach(r => {
+        registrationBody.innerHTML += `
+            <tr>
+                <td>${r.name}</td>
+                <td>${r.roll}</td>
+                <td>${r.dept}</td>
+                <td>${r.year}</td>
+                <td>${r.activity}</td>
+            </tr>
+        `;
+    });
+}

@@ -1,0 +1,31 @@
+function submitRegistration() {
+    const name = document.getElementById("stu-name").value.trim();
+    const roll = document.getElementById("stu-roll").value.trim();
+    const dept = document.getElementById("stu-dept").value.trim();
+    const year = document.getElementById("stu-year").value.trim();
+    const activity = activitySelect.value;
+
+    if (!name || !roll || !dept || !year || !activity) {
+        alert("Fill all details!");
+        return;
+    }
+
+    const newReg = { name, roll, dept, year, activity };
+
+    registrations.push(newReg);
+    saveRegistrations();
+
+    alert("Registration successful!");
+
+    // Clear input fields
+    document.getElementById("stu-name").value = "";
+    document.getElementById("stu-roll").value = "";
+    document.getElementById("stu-dept").value = "";
+    document.getElementById("stu-year").value = "";
+    activitySelect.value = "";
+
+    // IMPORTANT: Update admin page table if open
+    if (document.getElementById("registration-body")) {
+        renderRegistrations();
+    }
+}
